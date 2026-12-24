@@ -68,7 +68,7 @@ The companion ESP32 firmware features an interactive serial interface supporting
 To validate the multiwavelength pipeline under real-world conditions, a dynamic stability test was performed using a turmeric-in-water dispersion over a 36-minute time series. Following manual agitation, the sample was logged continuously to capture both transient mixing artifacts and long-term suspension relaxation.
 
 ### 1. Raw Spectral Evolution: Waterfall & Spectrogram View
-The initial optical behavior of the dispersion is captured across the raw spectral response. 
+The initial optical behaviour of the dispersion is captured across the raw spectral response. 
 
 <img src="C12880MA_Dispersion_Analyser/Spectral_Evolution_Coriander.png" alt="Waterfall plot of coriander dispersion spectra" width="700"> 
 <img src="C12880MA_Dispersion_Analyser/Spectral_Evolution_Turmeric_High.png" alt="Waterfall plot of turmeric_high dispersion spectra" width="700"> 
